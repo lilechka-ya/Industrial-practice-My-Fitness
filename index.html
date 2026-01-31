@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет по практике | Мой Фитнес</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./img/logo.svg" alt="Мой Фитнес">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about-app">О приложении</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#feature">Итоги месяца</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sharing">Шаринг</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visual-concept">Визуальная концепция</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        
+        <section id="about-app" class="mb-5 py-4">
+            <div class="row">
+                <div class="col-lg-10">
+                     <h1 class="display-5 fw-bold mb-4">Приложение «Мой фитнес»</h1>
+                     <p>Приложение «Мой Фитнес» — это социальная сеть и платформа для ведения здорового образа жизни, предназначенная для спортсменов и любителей фитнеса всех уровней. Основной функционал приложения включает отслеживание физической активности (шаги, дистанция, калории), планирование и контроль тренировок (силовых, кардио, групповых). Социальный аспект позволяет пользователям объединяться в сообщества, участвовать в челленджах, делиться своими достижениями и поддерживать друг друга, создавая мотивирующую среду для достижения личных и общих спортивных целей.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="feature" class="my-5 py-4">
+            <div class="row align-items-center gy-5">
+                <div class="col-md-6 order-2 order-md-1">
+                    <h2 class="fw-bold mb-4">Функционал «Итоги месяца»</h2>
+                    <p class="mb-4">В рамках практики разработан интерактивный раздел в формате Stories. Это персональный визуальный отчет, который генерируется в конце каждого месяца. Актуальность внедрения данного функционала в приложение обусловлена следующими факторами:</p>
+                    
+                    <ul class="custom-list">
+                        <li><i class="fas fa-check text-primary me-3"></i>повышение вовлеченности пользователей</li>
+                        <li><i class="fas fa-check text-primary me-3"></i>усиление социального взаимодействия</li>
+                        <li><i class="fas fa-check text-primary me-3"></i>улучшение удержания клиентов</li>
+                        <li><i class="fas fa-check text-primary me-3"></i>повышение информативности платформы.</li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 order-1 order-md-2 d-flex justify-content-center">
+                    <div class="mockup-wrapper">
+                        <button class="carousel-control-prev external-control" type="button" data-bs-target="#storyCarousel" data-bs-slide="prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div id="storyCarousel" class="carousel slide">
+                            <div class="phone-mockup">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active"><img src="./img/introductory slide.svg" alt="Макет 1"></div>
+                                    <div class="carousel-item"><img src="./img/kilocalories burned.svg" alt="Макет 2"></div>
+                                    <div class="carousel-item"><img src="./img/steps taken.svg" alt="Макет 3"></div>
+                                    <div class="carousel-item"><img src="./img/days on which we went.svg" alt="Макет 4"></div>
+                                    <div class="carousel-item"><img src="./img/health points.svg" alt="Макет 5"></div>
+                                    <div class="carousel-item"><img src="./img/pulse training.svg" alt="Макет 6"></div>
+                                    <div class="carousel-item"><img src="./img/favorite pulse activity.svg" alt="Макет 7"></div>
+                                    <div class="carousel-item"><img src="./img/final slide.svg" alt="Макет 8"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-next external-control" type="button" data-bs-target="#storyCarousel" data-bs-slide="next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="sharing" class="my-5 py-4">
+            <div class="row align-items-center gy-5">
+                <div class="col-md-6 d-flex justify-content-center">
+                    <div class="mockup-wrapper">
+                        <button class="carousel-control-prev external-control" type="button" data-bs-target="#sharingCarousel" data-bs-slide="prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div id="sharingCarousel" class="carousel slide">
+                            <div class="phone-mockup">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active"><img src="./img/вступительный слайд.svg" alt="Шаринг 1"></div>
+                                    <div class="carousel-item"><img src="./img/сожженые килокаллории.svg" alt="Шаринг 2"></div>
+                                    <div class="carousel-item"><img src="./img/пройденные шаги.svg" alt="Шаринг 3"></div>
+                                    <div class="carousel-item"><img src="./img/пройденные дни.svg" alt="Шаринг 4"></div>
+                                    <div class="carousel-item"><img src="./img/баллы здоровья.svg" alt="Шаринг 5"></div>
+                                    <div class="carousel-item"><img src="./img/пульсовые тренировки.svg" alt="Шаринг 6"></div>
+                                    <div class="carousel-item"><img src="./img/любимая пульсовая активность.svg" alt="Шаринг 7"></div>
+                                    <div class="carousel-item"><img src="./img/заключительный слайд.svg" alt="Шаринг 8"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-next external-control" type="button" data-bs-target="#sharingCarousel" data-bs-slide="next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">Режим «Шаринг»</h2>
+                    <p class="mb-4">Пользователи могут делиться своими достижениями в социальных сетях. При экспорте макет автоматически брендируется для повышения узнаваемости.</p>
+                    
+                    <div class="branding-info d-flex align-items-center">
+                        <div class="branding-dot bg-dark"></div>
+                        <p class="mb-0"><strong>Логотип фитнес-клуба</strong> — подчеркивает причастность к сообществу.</p>
+                    </div>
+                    <div class="branding-info d-flex align-items-center mb-3">
+                        <div class="branding-dot bg-primary"></div>
+                        <p class="mb-0"><strong>Логотип «Мой Фитнес»</strong> — для идентификации платформы.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="visual-concept">
+            <div class="design-concept mt-5 mb-5">
+                <h2 class="fw-bold mb-4 text-center text-md-start">Визуальная концепция</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="concept-card h-100">
+                                <i class="fas fa-palette concept-icon"></i>
+                                <div>
+                                    <h5 class="fw-bold">Эмоциональный триумф</h5>
+                                    <p class="small mb-0">Яркие, насыщенные цвета вызывают ассоциации с праздником и успехом. Это превращает сухую статистику в цифровую «медаль», вызывая чувство гордости за проделанную работу.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="concept-card h-100">
+                                <i class="fas fa-wave-square concept-icon"></i>
+                                <div>
+                                    <h5 class="fw-bold">Динамика и прогресс</h5>
+                                    <p class="small mb-0">Мягкие линии-узоры символизируют непрерывное движение и гибкость тела, подчеркивая живую энергию спорта.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="concept-card h-100">
+                                <i class="fas fa-eye concept-icon"></i>
+                                <div>
+                                    <h5 class="fw-bold">Визуальный акцент</h5>
+                                    <p class="small mb-0">Контраст с минималистичным интерфейсом приложения выделяет «Итоги» как особенное событие, которое случается раз в месяц.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="concept-card h-100">
+                                <i class="fas fa-share-alt concept-icon"></i>
+                                <div>
+                                    <h5 class="fw-bold">Адаптация под формат Stories</h5>
+                                    <p class="small mb-0">Креативное оформление адаптировано под тренды соцсетей, стимулируя пользователей чаще делиться своими результатами.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-5 bg-black text-white">
+        <div class="container text-center">
+            <img src="./img/logo.svg" alt="Logo" class="footer-logo mb-4">
+            <p class="mb-1 text-white opacity-75">Автор: Соенкова Лилиана</p>
+            <p class="small text-secondary">&copy; 2026. Отчет по производственной практике</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

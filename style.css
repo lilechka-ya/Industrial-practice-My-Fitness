@@ -1,0 +1,170 @@
+/* Общие настройки шрифта для всей страницы */
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    /* Унификация текста под стиль "lead" */
+    font-size: 1.15rem; 
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-weight: 700 !important;
+    line-height: 1.3;
+}
+
+/* Навигация */
+.navbar {
+    background-color: #FFFFFF;
+    padding: 20px 0;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+.nav-link {
+    color: #000000 !important;
+    font-weight: 500;
+    font-size: 1rem;
+    margin-left: 25px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #1E6FFF !important;
+}
+
+/* Список с иконками */
+.custom-list {
+    list-style: none;
+    padding: 0;
+}
+
+.custom-list li {
+    margin-bottom: 15px;
+}
+
+/* Точки в блоке шаринга */
+.branding-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+/* --- МОКАП ТЕЛЕФОНА --- */
+.mockup-wrapper {
+    position: relative;
+    padding: 0 60px; /* Место для стрелок */
+}
+
+.phone-mockup {
+    width: 240px;
+    height: 480px;
+    border: 10px solid #000000;
+    border-radius: 35px;
+    overflow: hidden;
+    background: #000000;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+}
+
+/* --- СТРЕЛКИ СНАРУЖИ --- */
+.external-control {
+    width: 44px;
+    height: 44px;
+    background-color: #1E6FFF;
+    border-radius: 50%;
+    opacity: 1;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+    position: absolute;
+}
+
+.carousel-control-prev.external-control { left: 0; }
+.carousel-control-next.external-control { right: 0; }
+
+.external-control:hover {
+    background-color: #000000;
+}
+
+.external-control i {
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+/* Блок визуальной концепции */
+.design-concept {
+    background-color: #FFFFFF;
+}
+
+.concept-card {
+    display: flex;
+    align-items: flex-start;
+    padding: 25px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.concept-card:hover {
+    border-color: #1E6FFF;
+    box-shadow: 0 10px 30px rgba(30, 111, 255, 0.08);
+    transform: translateY(-5px);
+}
+
+.concept-icon {
+    font-size: 1.5rem;
+    color: #1E6FFF;
+    background: rgba(30, 111, 255, 0.05);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.concept-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.concept-card p {
+    font-size: 0.95rem !important; /* Чуть меньше основного текста для иерархии */
+    line-height: 1.5;
+    color: #444444;
+}
+
+/* Футер */
+.bg-black {
+    background-color: #000000 !important;
+}
+
+.footer-logo {
+    filter: brightness(0) invert(1);
+    height: 30px;
+}
+
+hr {
+    border-top: 1px solid #EAEAEA;
+    opacity: 1;
+}
